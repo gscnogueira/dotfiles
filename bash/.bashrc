@@ -9,6 +9,7 @@
 #############################################
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias cdt='cd /tmp'
 
 #############################################
 # Environment Variables
