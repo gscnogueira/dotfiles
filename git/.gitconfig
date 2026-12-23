@@ -1,0 +1,6 @@
+[user]
+	email = gabrielscnogueira@gmail.com
+	name = Gabriel Nogueira
+[alias]
+	s = status --short
+	l = log --oneline
