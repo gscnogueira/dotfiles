@@ -10,12 +10,14 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias cdt='cd /tmp'
+alias e='emacsclient -nw'
 
 #############################################
 # Environment Variables
 #############################################
 export EDITOR="vim"
 export PAGER="less"
+export STOW_DIR=".dotfiles"
 
 #############################################
 # Prompt configurations 
