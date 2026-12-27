@@ -17,7 +17,7 @@ alias e='emacsclient -nw'
 #############################################
 export EDITOR="vim"
 export PAGER="less"
-export STOW_DIR=".dotfiles"
+export STOW_DIR="$HOME/.dotfiles"
 
 #############################################
 # Prompt configurations 
